@@ -1,8 +1,8 @@
-# Gloam
+# Husk
 
-Gloam is a browser based prediction market for BTC, ETH, and SOL price outcomes. Users make predictions with practice points. Each market shows its win condition before trading, and resolved markets display the recorded price evidence used to determine the outcome.
+Husk is a browser based prediction market for BTC, ETH, and SOL price outcomes. Users make predictions with practice points. Each market shows its win condition before trading, and resolved markets display the recorded price evidence used to determine the outcome.
 
-> Gloam uses practice points. The interface does not process deposits or real money.
+> Husk uses practice points. The interface does not process deposits or real money.
 
 ## Features
 

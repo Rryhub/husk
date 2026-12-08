@@ -88,7 +88,7 @@ async function trade(){
   toast(S.act==='buy'?`Bought ${fmt(data.shares,2)} ${S.side} shares`:`Sold for ${fmt(data.amount)} pts`);await load()}
 
 function authModal(){
-  $('#modal').innerHTML=`<div class="sheet"><button class="x" data-act="close" aria-label="Close">&times;</button><h2>Join Gloam</h2><p class="hint">New accounts start with 1,000 practice points. No real money.</p>
+  $('#modal').innerHTML=`<div class="sheet"><button class="x" data-act="close" aria-label="Close">&times;</button><h2>Join Husk</h2><p class="hint">New accounts start with 1,000 practice points. No real money.</p>
   <label class="field">Username (new accounts)<input id="un" autocomplete="username"></label><label class="field">Email<input id="em" type="email" autocomplete="email"></label><label class="field">Password (6+ characters)<input id="pw" type="password" autocomplete="current-password"></label>
   <button class="btn pri" data-act="signin">Sign in</button><button class="btn" data-act="signup">Create account</button></div>`;$('#modal').hidden=false;S.sel=null}
 
@@ -98,7 +98,7 @@ async function auth(kind){
     if(error){toast(error.message,1);return}
     if(!data.session){toast('Check your email to confirm, then sign in');return}}
   else{const {error}=await sb.auth.signInWithPassword({email,password});if(error){toast(error.message,1);return}}
-  $('#modal').hidden=true;toast('Welcome to Gloam');load()}
+  $('#modal').hidden=true;toast('Welcome to Husk');load()}
 
 function newModal(){
   if(!S.user){authModal();return}
