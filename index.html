@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gloam - predict what happens next</title>
+<meta name="theme-color" content="#17172b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./">gloam</a>
+  <div id="ticker" class="ticker"></div>
+  <div id="acct" class="acct"></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Predict what happens next.</h1>
+    <p>Every market states its exact win rule before you trade. Every result is settled from recorded Pyth prices, with the evidence shown.</p>
+  </section>
+  <nav class="tabs" id="tabs">
+    <button data-tab="markets" class="on">Markets</button>
+    <button data-tab="mine">My bets</button>
+    <button data-tab="feed">Activity</button>
+    <button data-act="new" class="new">New market</button>
+  </nav>
+  <div id="view"></div>
+</main>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
